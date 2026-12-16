@@ -47,7 +47,12 @@
 
   networking = {
     hostName = "GLaDOS";
-    networkmanager.enable = true;
+    networkmanager = {
+      enable = true;
+      plugins = with pkgs; [
+        networkmanager-openvpn
+      ];
+    };
   };
 
   time.timeZone = "Europe/Dublin";
@@ -88,7 +93,10 @@
 
   users.users.actualpanda = {
     isNormalUser = true;
-    extraGroups = [ "wheel" ];
+    extraGroups = [
+      "wheel"
+      "networkmanager"
+    ];
     initialPassword = "pw123";
     packages = with pkgs; [
       tree
@@ -116,10 +124,11 @@
     neovim
     nerd-fonts._0xproto
     llvm
-    nil
     openssh
+    openvpn
     rustup
     tmux
+    unzip
     vim
     wget
     wl-clipboard
