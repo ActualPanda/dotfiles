@@ -111,8 +111,11 @@
 
   environment.systemPackages = with pkgs; [
     alacritty
+    clang
+    gcc
     neovim
     nerd-fonts._0xproto
+    llvm
     nil
     openssh
     rustup
