@@ -13,12 +13,15 @@
   home.backupFileExtension = "backup";
 
   home.packages = [
+    pkgs.btop
     pkgs.fd
+    pkgs.legcord
     pkgs.nil
     pkgs.nixfmt
     pkgs.ripgrep
     pkgs.stylua
     pkgs.tree-sitter
+    pkgs.zls
   ];
   programs.bash = {
     enable = true;
