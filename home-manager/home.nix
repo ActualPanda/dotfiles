@@ -13,8 +13,10 @@
   home.backupFileExtension = "backup";
 
   home.packages = [
+    pkgs.fd
     pkgs.nil
     pkgs.nixfmt
+    pkgs.ripgrep
     pkgs.stylua
     pkgs.tree-sitter
   ];
