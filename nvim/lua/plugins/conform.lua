@@ -4,7 +4,8 @@ return {
     formatters_by_ft = {
       lua = { "stylua" },
       cpp = { "clang-format" },
-      nix = { "nixfmt" }
+      nix = { "nixfmt" },
+      rust = { "rustfmt" },
     },
     format_on_save = {
       timeout_ms = 500,
