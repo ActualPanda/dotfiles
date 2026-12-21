@@ -22,7 +22,7 @@ opt.splitbelow = true
 opt.termguicolors = true
 opt.undofile = true
 opt.updatetime = 250
-opt.timeoutlen = 300
+opt.timeoutlen = 1500
 
 opt.clipboard = "unnamedplus"
 
