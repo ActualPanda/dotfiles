@@ -13,5 +13,16 @@ return {
     vim.lsp.enable("clangd")
     vim.lsp.enable("nil")
     vim.lsp.enable("zls")
+
+    vim.diagnostic.config({
+      virtual_text = false
+      virtual_lines = true,
+      signs = true,
+      underline = true,
+      update_in_insert = false,
+      severity_sort = true,
+    })
+
+    vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "Code Action" })
   end,
 }
