@@ -15,7 +15,7 @@ return {
     vim.lsp.enable("zls")
 
     vim.diagnostic.config({
-      virtual_text = false
+      virtual_text = false,
       virtual_lines = true,
       signs = true,
       underline = true,
