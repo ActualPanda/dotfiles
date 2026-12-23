@@ -35,19 +35,6 @@
     settings.user.email = "robertosheagamedev@gmail.com";
   };
 
-  services.mako.enable = true;
-
-  services.cliphist = {
-    enable = true;
-    systemdTargets = [ "config.wayland.systemd.target" ];
-    extraOptions = [
-      "-max-dedupe-search"
-      "10"
-      "-max-items"
-      "500"
-    ];
-  };
-
   home.file = {
     ".config/nvim" = {
       source = config.lib.file.mkOutOfStoreSymlink "/home/actualpanda/.local/state/dotfiles/nvim";
