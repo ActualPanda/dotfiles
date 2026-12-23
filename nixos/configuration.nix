@@ -59,25 +59,20 @@
 
   i18n.defaultLocale = "en_IE.UTF-8";
 
-  environment.plasma6.excludePackages = with pkgs.kdePackages; [
-    elisa
-    kate
-    kmail
-    konsole
-    kontact
-    ktnef
-    merkuro
-    plasma-browser-integration
-  ];
-
   services = {
-    desktopManager.plasma6.enable = true;
-    displayManager.plasma-login-manager.enable = true;
+    picom.enable = true;
+    displayManager.ly.enable = true;
     xserver = {
       enable = true;
-      xkb = {
-        layout = "ie";
+      autoRepeatDelay = 200;
+      autoRepeatInterval = 35;
+      windowManager = {
+        xmonad = {
+          enable = true;
+          enableContribAndExtras = true;
+        };
       };
+      xkb.layout = "ie";
       videoDrivers = [ "modesetting" ];
     };
 
@@ -97,10 +92,6 @@
       "wheel"
       "networkmanager"
     ];
-    initialPassword = "pw123";
-    packages = with pkgs; [
-      tree
-    ];
   };
 
   programs = {
@@ -119,19 +110,20 @@
 
   environment.systemPackages = with pkgs; [
     alacritty
+    kitty
+    rofi
     clang
     gcc
     neovim
-    nerd-fonts._0xproto
-    llvm
+    nerd-fonts.fira-code
     openssh
     openvpn
-    rustup
     tmux
     unzip
     vim
     wget
     wl-clipboard
+    xmobar
   ];
 
   system.stateVersion = "26.11";
