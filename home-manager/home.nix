@@ -42,8 +42,14 @@
     ".config/tmux" = {
       source = config.lib.file.mkOutOfStoreSymlink "/home/actualpanda/.local/state/dotfiles/tmux";
     };
-    ".config/alacritty" = {
-      source = config.lib.file.mkOutOfStoreSymlink "/home/actualpanda/.local/state/dotfiles/alacritty";
+    ".config/kitty" = {
+      source = config.lib.file.mkOutOfStoreSymlink "/home/actualpanda/.local/state/dotfiles/kitty/";
+    };
+    ".config/xmonad" = {
+      source = config.lib.file.mkOutOfStoreSymlink "/home/actualpanda/.local/state/dotfiles/xmonad";
+    };
+    ".config/xmobar" = {
+      source = config.lib.file.mkOutOfStoreSymlink "/home/actualpanda/.local/state/dotfiles/xmobar";
     };
   };
 }
