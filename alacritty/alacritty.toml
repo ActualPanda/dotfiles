@@ -1,9 +1,0 @@
-[general]
-live_config_reload = true
-
-[font.normal]
-family = "0xProto Nerd Font Mono"
-style = "Regular"
-
-[window]
-opacity = 0.8
