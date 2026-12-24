@@ -9,9 +9,11 @@ return {
       },
     })
     vim.lsp.config("nil", {})
+    vim.lsp.config("rust_analyzer", {})
     vim.lsp.config("zls", {})
     vim.lsp.enable("clangd")
     vim.lsp.enable("nil")
+    vim.lsp.enable("rust_analyzer")
     vim.lsp.enable("zls")
 
     vim.diagnostic.config({
