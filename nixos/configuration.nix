@@ -110,14 +110,14 @@
 
   environment.systemPackages = with pkgs; [
     alacritty
-    kitty
-    rofi
     clang
     gcc
+    kitty
     neovim
     nerd-fonts.fira-code
     openssh
     openvpn
+    rofi
     tmux
     unzip
     vim
