@@ -3,6 +3,6 @@ return {
   lazy = false,
   build = ":TSUpdate",
   config = function()
-    require("nvim-treesitter").install({ "rust", "zig", "nix" })
+    require("nvim-treesitter").install({ "rust", "zig", "nix", "wgsl" })
   end,
 }
