@@ -9,7 +9,15 @@ return {
       },
     })
     vim.lsp.config("nil", {})
-    vim.lsp.config("rust_analyzer", {})
+    vim.lsp.config("rust_analyzer", {
+      settings = {
+        ["rust-analyzer"] = {
+          diagnostics = {
+            disabled = { "inactive_code" },
+          },
+        },
+      },
+    })
     vim.lsp.config("zls", {})
     vim.lsp.enable("clangd")
     vim.lsp.enable("nil")
